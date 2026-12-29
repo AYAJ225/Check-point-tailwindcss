@@ -4,6 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./tailwind-output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
     <title>tailwindcss</title>
   </head>
   <body class="mx-auto">
@@ -133,7 +141,7 @@
               Your tech reading journey
             </h2>
             <div
-              class="grid grid-cols-2 justify-center items-center gap-5 w-[80%] mx-auto"
+              class="grid grid-cols-1 md:grid-cols-2 justify-center items-center gap-5 w-[80%] mx-auto"
             >
               <div class="flex flex-col gap-3">
                 <span
@@ -269,7 +277,7 @@
       <section class="w-[90%] lg:w-[60%] mx-auto pb-[50px] text-[#0b2b33]">
         <!-- Étoiles -->
 
-        <div class="mb-10 flex gap-2 text-3xl text-[#ffa16c]">
+        <div class="mb-10 flex gap-2 text-3xl text-[#ffa16c] w-[90%] mx-auto">
           <span>★</span>
           <span>★</span>
           <span>★</span>
@@ -280,7 +288,7 @@
         <!-- Citation -->
 
         <blockquote
-          class="font-mono text-2xl font-bold leading-tight md:text-4xl w-[90%]"
+          class="font-mono text-2xl font-bold leading-tight md:text-4xl w-[90%] mx-auto"
         >
           'This book club transformed my technical reading from a solitary
           activity into an enriching community experience. The discussions are
@@ -289,11 +297,53 @@
 
         <!-- Auteur -->
 
-        <p class="mt-10 text-xl text-[#38535b]">
+        <p class="mt-10 text-xl text-[#38535b] w-[90%] mx-auto">
           Sarah Chen, Software Architect
         </p>
       </section>
     </main>
-    <footer></footer>
+    <footer class="bg-[#062731] rounded-t-2xl">
+      <div
+        class="relative after:absolute after:content-[''] after:h-[1px] after:w-[80%] after: after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:bg-white w-[90%] mx-auto"
+      >
+        <h2
+          class="text-4xl md:text-6xl font-semibold lg:w-[60%] mx-auto pt-[30px] pb-[50px] text-white text-center leading-tight"
+        >
+          Ready to debug your reading list?
+        </h2>
+        <a
+          href=""
+          class="flex justify-center items-center gap-3 text-white border-2 border-white rounded-md font-bold py-[15px] px-[15px] hover:outline-2 hover:outline-white hover:outline-offset-4 w-fit mx-auto"
+          >REVIEW MEMBERSHIP OPTIONS <i class="bi bi-arrow-up"></i>
+        </a>
+        <div class="flex justify-center items-center gap-2 pt-[20px] pb-[40px]">
+          <img
+            src="./src/img/image-avatars.webp"
+            alt=""
+            class="h-10 object-cover"
+          />
+          <div class="flex flex-col">
+            <div class="flex">
+              <img src="./src/img/icon-star.svg" alt="" />
+              <img src="./src/img/icon-star.svg" alt="" />
+              <img src="./src/img/icon-star.svg" alt="" />
+              <img src="./src/img/icon-star.svg" alt="" />
+            </div>
+            <div>
+              <p class="text-white">200+ developers joined already</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="flex justify-between items-center py-[30px] text-white w-[80%] mx-auto"
+      >
+        <p>&copy; 2024 – Tech Book Club</p>
+        <div class="flex gap-3">
+          <img src="./src/img/logo-bluesky.svg" alt="" />
+          <img src="./src/img/logo-linkedin.svg" alt="" />
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
